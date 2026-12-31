@@ -2,7 +2,7 @@
   "site": {
     "brand": "PK QUANTUM",
     "tagline": "Browse and download Android apps built and published by PK QUANTUM.",
-    "about": "Independent Android app collection built in Android Studio — spanning games, shopping, health reminders, PDF utilities, and camera-based pose detection. Replace this bio with your own story anytime in apps.json.",
+    "about": "Independent Android app collection built in Android Studio \u2014 spanning games, shopping, health reminders, PDF utilities, and camera-based pose detection. Replace this bio with your own story anytime in apps.json.",
     "email": "[your email]"
   },
   "apps": [
@@ -28,7 +28,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "Block World screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "Block World screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -54,7 +54,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "DUEL ARENA screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "DUEL ARENA screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -80,7 +80,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "Neon City screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "Neon City screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -105,7 +105,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "SuperRunner screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "SuperRunner screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -130,7 +130,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "PK E-MART screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "PK E-MART screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -156,31 +156,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "PK MEDICINE screenshot placeholder — add your own screenshot in apps.json"
-        }
-      ]
-    },
-    {
-      "id": "food-booking-app",
-      "name": "FOOD BOOKING APP",
-      "platform": "Android",
-      "shortDescription": "Food ordering app with curated menu items and a checkout payment screen.",
-      "description": "FOOD BOOKING APP is an Android food ordering app featuring a variety of snacks, bowls, and traditional dishes — including French Fries, Garden Salad, Avocado Toast, Berry Smoothie Bowl, Idli with Sambar, and Ragi Dosa — paired with a payment activity.",
-      "icon": "assets/icons/food-booking-app.webp",
-      "downloadUrl": "downloads/food-booking-app.apk",
-      "downloadLabel": "food-booking-app.apk (debug build)",
-      "version": "1.0",
-      "fileSize": "26.82 MB",
-      "lastUpdated": "2026-10-21",
-      "features": [
-        "Menu featuring snacks, bowls, salads, and South Indian dishes",
-        "Dedicated payment screen for completing orders",
-        "Local data persistence with SharedPreferences"
-      ],
-      "screenshots": [
-        {
-          "src": "assets/screenshot-placeholder.svg",
-          "alt": "FOOD BOOKING APP screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "PK MEDICINE screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
@@ -204,31 +180,7 @@
       "screenshots": [
         {
           "src": "assets/screenshot-placeholder.svg",
-          "alt": "PDF READER screenshot placeholder — add your own screenshot in apps.json"
-        }
-      ]
-    },
-    {
-      "id": "human-joint-movement",
-      "name": "Human Joint & Movement",
-      "platform": "Android",
-      "shortDescription": "Real-time camera pose detection app built with CameraX and Google ML Kit.",
-      "description": "Human Joint & Movement uses Android CameraX and Google ML Kit Pose Detection to analyze live camera frames and detect human poses and joint positions in real time. Because the debug APK is 142.31 MB (over GitHub's 100 MB single-file limit), upload it to GitHub Releases and paste the release URL into apps.json to enable direct downloads.",
-      "icon": "assets/icons/human-joint-movement.svg",
-      "downloadUrl": "",
-      "downloadLabel": "APK is 142.31 MB — upload to GitHub Releases and paste the link in apps.json",
-      "version": "1.0",
-      "fileSize": "142.31 MB",
-      "lastUpdated": "2026-11-25",
-      "features": [
-        "Real-time camera preview using Android CameraX",
-        "On-device human pose detection powered by Google ML Kit",
-        "Live image analysis with camera permission handling"
-      ],
-      "screenshots": [
-        {
-          "src": "assets/screenshot-placeholder.svg",
-          "alt": "Human Joint & Movement screenshot placeholder — add your own screenshot in apps.json"
+          "alt": "PDF READER screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     }
