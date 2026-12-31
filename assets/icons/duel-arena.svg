@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <path fill="#00BFFF" d="M 0,0 L 280,0 L 230,256 L 270,512 L 0,512 Z"/>
+  <path fill="#FF3366" d="M 280,0 L 512,0 L 512,512 L 270,512 L 230,256 Z"/>
+  <path fill="none" stroke="#FFD700" stroke-width="30" stroke-linejoin="miter" d="M 280,-20 L 230,256 L 270,532"/>
+  <g transform="rotate(-15 150 220)">
+    <path fill="#FFFFFF" stroke="#1A1A2E" stroke-width="20" stroke-linejoin="round" d="M 60,130 h 180 a 30,30 0 0 1 30,30 v 180 a 30,30 0 0 1 -30,30 h -180 a 30,30 0 0 1 -30,-30 v -180 a 30,30 0 0 1 30,-30 z"/>
+    <path fill="#1A1A2E" d="M 90,190 L 130,210 L 130,195 L 90,175 Z"/>
+    <path fill="#1A1A2E" d="M 210,190 L 170,210 L 170,195 L 210,175 Z"/>
+    <path fill="#1A1A2E" d="M 110,230 a 15,15 0 1,0 30,0 a 15,15 0 1,0 -30,0"/>
+    <path fill="#1A1A2E" d="M 160,230 a 15,15 0 1,0 30,0 a 15,15 0 1,0 -30,0"/>
+    <path fill="#1A1A2E" d="M 100,270 Q 150,310 200,270 Q 150,290 100,270 Z"/>
+  </g>
+  <g transform="rotate(15 360 280)">
+    <path fill="#FFEA00" stroke="#1A1A2E" stroke-width="20" d="M 360,160 a 120,120 0 1,0 0,240 a 120,120 0 1,0 0,-240"/>
+    <path fill="#1A1A2E" d="M 300,240 L 340,260 L 340,245 L 300,225 Z"/>
+    <path fill="#1A1A2E" d="M 420,240 L 380,260 L 380,245 L 420,225 Z"/>
+    <path fill="#1A1A2E" d="M 320,280 a 15,15 0 1,0 30,0 a 15,15 0 1,0 -30,0"/>
+    <path fill="#1A1A2E" d="M 370,280 a 15,15 0 1,0 30,0 a 15,15 0 1,0 -30,0"/>
+    <path fill="#1A1A2E" d="M 310,320 Q 360,360 410,320 Q 360,340 310,320 Z"/>
+  </g>
+  <path fill="#1A1A2E" stroke="#FFFFFF" stroke-width="8" d="M 180,390 L 220,490 L 245,490 L 285,390 L 255,390 L 232.5,455 L 210,390 Z M 295,490 C 275,490 270,470 295,455 C 320,440 320,410 295,400 L 290,390 C 350,390 350,440 310,455 C 270,470 270,490 310,490 Z"/>
+</svg>
