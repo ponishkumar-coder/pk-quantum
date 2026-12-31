@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Brand Name] — Apps</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("app-showcase-theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+        </span>
+        <span data-site-brand>[Your Brand Name]</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" aria-current="page">Apps</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="privacy.html">Privacy</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-eyebrow">Published Apps</span>
+        <h1>Apps by <span data-site-brand>[Your Brand Name]</span></h1>
+        <p id="site-tagline">Browse and download the apps I have built and published.</p>
+      </div>
+    </section>
+
+    <section class="apps-section" aria-labelledby="apps-heading">
+      <div class="container">
+        <h2 id="apps-heading" class="sr-only">App catalog</h2>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <label for="search-input" class="sr-only">Search apps</label>
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Search apps by name, description, or platform..."
+              autocomplete="off"
+            >
+          </div>
+          <p id="results-count" class="results-count" aria-live="polite">Loading apps...</p>
+        </div>
+
+        <div id="apps-grid" class="apps-grid"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>No matching apps</h3>
+          <p>Try a different search term or clear the search box to see all apps.</p>
+          <button id="clear-search" class="btn btn-secondary" type="button">Clear search</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="surface-panel about-grid">
+          <div>
+            <h2 id="about-heading" class="section-heading">About</h2>
+            <p id="site-about">[Write a short introduction about yourself, your brand, or the kind of apps you build.]</p>
+          </div>
+          <div>
+            <h2 class="section-heading">Contact</h2>
+            <p>Have questions, feedback, or need support for an app? Reach out via email:</p>
+            <div id="site-contact">
+              <span class="contact-line">[your email]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; <span id="current-year"></span> <span data-site-brand>[Your Brand Name]</span></p>
+      <div class="footer-links">
+        <a href="index.html">Apps</a>
+        <a href="#about">About &amp; Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
