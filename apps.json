@@ -3,7 +3,7 @@
     "brand": "PK QUANTUM",
     "tagline": "Browse and download Android apps built and published by PK QUANTUM.",
     "about": "Independent Android app collection built in Android Studio \u2014 spanning games, shopping, health reminders, PDF utilities, and camera-based pose detection. Replace this bio with your own story anytime in apps.json.",
-    "email": "[your email]"
+    "email": "ponishkumar2012@gmail.com"
   },
   "apps": [
     {
@@ -106,31 +106,6 @@
         {
           "src": "assets/screenshot-placeholder.svg",
           "alt": "SuperRunner screenshot placeholder \u2014 add your own screenshot in apps.json"
-        }
-      ]
-    },
-    {
-      "id": "pk-e-mart",
-      "name": "PK E-MART",
-      "platform": "Android",
-      "shortDescription": "Shopping storefront app with product search, category browsing, and item details.",
-      "description": "PK E-MART is a multi-category shopping app built for Android. Browse clothing and everyday items, search products quickly, view dedicated item detail screens, and sign in through the built-in login screen.",
-      "icon": "assets/icons/pk-e-mart.webp",
-      "downloadUrl": "downloads/pk-e-mart.apk",
-      "downloadLabel": "pk-e-mart.apk (debug build)",
-      "version": "1.0",
-      "fileSize": "8.92 MB",
-      "lastUpdated": "2026-11-05",
-      "features": [
-        "Product catalog and search bar for quick discovery",
-        "Category browsing including clothing and food items",
-        "Dedicated item details view with pricing",
-        "Built-in customer login screen"
-      ],
-      "screenshots": [
-        {
-          "src": "assets/screenshot-placeholder.svg",
-          "alt": "PK E-MART screenshot placeholder \u2014 add your own screenshot in apps.json"
         }
       ]
     },
